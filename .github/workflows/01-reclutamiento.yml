@@ -21,6 +21,22 @@ jobs:
                 echo "Repositorio: ${{ github.repository }}"
                 echo "Repositorio: ${{ github.sha }}"
                 echo "Repositorio: ${{ toJson(github) }}"
+
+            - name: Capacidades de agentes
+              run: |
+                echo "Sistema operativo"
+                uname -a
+                echo "Habilidades tecnicas"
+                node --version
+                git --version
+                python. --version
+
+
+            - name: Reconocimiento de terreno
+              run: |
+                echo "Reconocimiento de terreno"
+                ls/
+
     
 
     
