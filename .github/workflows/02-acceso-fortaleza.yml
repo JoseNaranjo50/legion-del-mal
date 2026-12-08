@@ -1,5 +1,5 @@
 
-name: ⛰️Acceso a la fortaleza prohibida
+name: ⛰️ Acceso a la fortaleza prohibida
 
 on:
   workflow_dispatch:
@@ -17,4 +17,20 @@ jobs:
           echo ""
           echo Buscar archivos legion
           echo ""
-          echo "✖️ NO HAY PERMISOS"
+          echo "❌ NO HAY PERMISOS"
+
+      - name: 'Brainiac desbloquea la bóveda'
+        uses: actions/checkout@v4
+
+      - name: 'Ahora sí, vamos a ver los planes'
+        run: |
+          echo "Buscar los archivos de la Legión"
+          ls -la
+          echo "✅ Funciona!!!"
+          echo ""
+          echo "Planes:"
+          ls planes/
+          echo "Villanos:"
+          ls miembros/ PONER PRIMERO VILLANOS
+          echo "Inteligencia:"
+          ls inteligencia/
