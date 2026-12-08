@@ -31,6 +31,6 @@ jobs:
           echo "Planes:"
           ls planes/
           echo "Villanos:"
-          ls miembros/ PONER PRIMERO VILLANOS
+          ls miembros/ 
           echo "Inteligencia:"
           ls inteligencia/
