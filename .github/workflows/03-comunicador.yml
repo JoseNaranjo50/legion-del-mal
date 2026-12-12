@@ -25,6 +25,17 @@ on:
                 - 🔵Normal
                 - 🟡Alta
                 - 🔴Critica
+        cow_character:
+            description: 'Personaje'
+            required: true
+            type: choice
+            options:
+                - eyes
+                - ghostbusters
+                - dragon
+                - fox
+                - king
+
 
 jobs:
   transmitir-mensaje:
@@ -42,8 +53,9 @@ jobs:
           echo "==============================="
           echo ""
           echo "De: ${{ inputs.villano }}"
+          echo "Fecha: $(date -u +"%d/%m/%Y - %H:%M UTC")"
           echo ""
           echo "           Mensaje             "
-          cowsay -f eyes "${{ inputs.mensaje }}"
+          cowsay -f "${{ inputs.cow_character }}" "${{ inputs.mensaje }}"
           echo ""
           echo "Prioridad: ${{ inputs.prioridad }}"
