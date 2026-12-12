@@ -1,0 +1,47 @@
+
+name: Comunicador de la legion
+
+on:
+  workflow_dispatch:
+    inputs:
+        villano:
+            description: 'Que villano envia el mensaje'
+            required: true
+            type: choice
+            options:
+                - Lex Luthor
+                - Magneto
+                - Joker
+                - Harly Quin
+        mensaje:
+            description: 'Mensaje para consejo'
+            required: true
+            default: 'La mision fue un exito'
+        prioridad:
+            description: 'Nivel de prioridad'
+            required: true
+            type: choice
+            options:
+                - 🔵Normal
+                - 🟡Alta
+                - 🔴Critica
+
+jobs:
+  transmitir-mensaje:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # Runs a set of commands using the runners shell
+      - name: Run a multi-line script
+        run: |
+          echo "==============================="
+          echo "   Tranmision interceptada     "
+          echo "==============================="
+          echo ""
+          echo "De: ${{ inputs.villano }}"
+          echo ""
+          echo "Mensaje: ${{ inputs.mensaje }}"
+          echo ""
+          echo "Prioridad: ${{ inputs.prioridad }}"
