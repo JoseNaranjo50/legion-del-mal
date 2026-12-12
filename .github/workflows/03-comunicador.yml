@@ -44,6 +44,6 @@ jobs:
           echo "De: ${{ inputs.villano }}"
           echo ""
           echo "           Mensaje             "
-          echo -f eyes "${{ inputs.mensaje }}"
+          cowsay -f eyes "${{ inputs.mensaje }}"
           echo ""
           echo "Prioridad: ${{ inputs.prioridad }}"
