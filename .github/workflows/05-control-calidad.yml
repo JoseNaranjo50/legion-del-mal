@@ -1,12 +1,12 @@
 name: Control de Calidad
 
 on:
-  # push:
-  #   branches: [main]
-  # pull_request:
-  #   branches: [main]
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 
-  workflow_dispatch:
+  # workflow_dispatch:
 
 jobs:
     revision-de-calidad:
@@ -14,6 +14,5 @@ jobs:
 
         steps:
             - name: Brainiac accede a los planes 
-              run: |
-                chmod +x scripts/validar-planes.sh 
+              run: |               
                 ./scripts/validar-planes.sh
