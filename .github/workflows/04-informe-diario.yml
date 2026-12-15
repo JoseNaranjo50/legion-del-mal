@@ -71,8 +71,8 @@ jobs:
 
       - name: Brainiac archiva el informe
         run: |
-          git config user.name "Brainiac"
-          git config user.email "brainiac@legion-del-mal.dev"
+          git config user.name "Brainiac01"
+          git config user.email "brainiac01@legion.com"
           git add readme.md
           git commit -m "📊 Informe diario de dominación - $(date -u +%Y-%m-%d)"
           git push
