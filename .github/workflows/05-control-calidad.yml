@@ -6,13 +6,15 @@ on:
   pull_request:
     branches: [main]
 
-  # workflow_dispatch:
-
 jobs:
-    revision-de-calidad:
-        runs-on: ubuntu-latest
+  revision-de-calidad:
+    runs-on: ubuntu-latest
 
-        steps:
-            - name: Brainiac accede a los planes 
-              run: |               
-                ./scripts/validar-planes.sh
+    steps:
+      - name: Brainiac accede a los planes
+        uses: actions/checkout@v4
+
+      - name: El consejo revisa los cambios
+        run: |
+          chmod +x scripts/validar-planes.sh
+          ./scripts/validar-planes.sh
